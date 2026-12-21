@@ -1,0 +1,10 @@
+# this programm ask for my name and say hello
+print('hello, world!') 
+print('wath is your name ?')
+my_name= input('>')
+print('it is good to meet you,'+ my_name)
+print('the lenght of your name is :')
+print(len(my_name))
+print('what is your age?')
+my_age=input('>')
+print('you will be '+ str(int(my_age) + 1)+ ' in a year.')
