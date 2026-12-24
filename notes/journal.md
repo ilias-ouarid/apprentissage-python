@@ -23,3 +23,10 @@
 - **Lecture :** Automate the Boring Stuff, chapitre 1, section 7 (questions d'entraînement)
 - **Bloqué :** j'ai tapé du Python dans PowerShell → il faut d'abord taper python.
 - **Prochaine étape :** chapitre 2.
+
+
+## 24/12/2026
+- **Appris :** les conditions if, elif et else ; les comparaisons (==, !=, <, >) ; la différence entre = (ranger une valeur) et == (comparer) ; le code indenté sous un if ne s'exécute que si la condition est vraie.
+- **Lecture :** Automate the Boring Stuff, chapitre 2
+- **Bloqué :** 'Alive' au lieu de 'Alice' → la condition était fausse, donc rien ne s'affichait ; j'avais collé une commande de lancement dans le shell >>> au lieu de PowerShell.
+- **Prochaine étape :** réviser les chapitres 1 et 2, puis attaquer le chapitre 3.
