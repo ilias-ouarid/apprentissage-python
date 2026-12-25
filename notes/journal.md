@@ -34,6 +34,6 @@
 
 ## 25/12/2026
 - **Appris :** révision des chapitres 1 et 2 (7 bonnes réponses sur 8) ; la boucle while répète un bloc tant que la condition est vraie ; break sort de la boucle ; continue repart au début de la boucle.
-- - **Lecture :** Automate the Boring Stuff, chapitre 3, section 1 jusqu'à continue (la partie sur bool() n'est pas encore lue)
+- **Lecture :** Automate the Boring Stuff, chapitre 3, section 1 jusqu'à continue (la partie sur bool() n'est pas encore lue)
 - **Bloqué :** input() renvoie toujours du texte → il faut int() pour calculer ; j'ai cliqué sur ▶ alors que le terminal était dans le shell >>> → il faut d'abord exit() ; mon print('thank you') était indenté dans la boucle → il se répétait à chaque tour.
--- **Prochaine étape :** chapitre 3, finir la section 1 (bool()), puis les boucles for et range().
+- **Prochaine étape :** chapitre 3, finir la section 1 (bool()), puis les boucles for et range().git add .
