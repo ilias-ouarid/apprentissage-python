@@ -41,6 +41,6 @@
 
 ## 27/12/2026
 - **Appris :** liste de mes 10 problèmes à automatiser (top 3 : n°10 rapport Excel, n°7 prospects Facebook, n°3 confirmation des commandes) ; révision de while, break et continue ; les valeurs vraies et fausses : 0, 0.0 et '' sont fausses, tout le reste est vrai ; while not name: ; début des boucles for avec range().
-- **Lecture :** Automate the Boring Stuff, chapitre 3, fin de la section 1 (bool) et début de la section 2 (boucles for et range)
+- **Lecture :** Automate the Boring Stuff, chapitre 3, fin de la section 1 (bool), section 2 (boucles for et range) et section 3 (importer des modules)
 - **Bloqué :** chaque input() doit être converti avec int(), pas seulement le premier ; j'ai encore cliqué sur ▶ alors que le terminal était dans >>> → taper exit() dès que je finis mes tests ; un tableau tour par tour aide à comprendre une boucle.
 - **Prochaine étape :** chapitre 3, à partir de « Ending a Program Early with sys.exit() », puis n8n.
