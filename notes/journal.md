@@ -44,3 +44,17 @@
 - **Lecture :** Automate the Boring Stuff, chapitre 3, fin de la section 1 (bool), section 2 (boucles for et range) et section 3 (importer des modules)
 - **Bloqué :** chaque input() doit être converti avec int(), pas seulement le premier ; j'ai encore cliqué sur ▶ alors que le terminal était dans >>> → taper exit() dès que je finis mes tests ; un tableau tour par tour aide à comprendre une boucle.
 - **Prochaine étape :** chapitre 3, à partir de « Ending a Program Early with sys.exit() », puis n8n.
+
+
+## 28/12/2026
+- **Appris :** révision de for, range() et random.randint() (randint inclut la fin, range non) ; sys.exit() arrête le programme ; les trous %s dans un texte ; le jeu Pierre, feuille, ciseaux en entier.
+- **Lecture :** Automate the Boring Stuff, chapitre 3, section 4 (sys.exit()) et sections 5 et 6 (Devine le nombre ; Pierre, feuille, ciseaux)
+- **Bloqué :** relancer avec ▶ pendant qu'un programme attend une réponse → arrêter d'abord avec Ctrl + C ; la fin du jeu était collée à gauche, donc en dehors de la boucle → tout ce qui se répète doit être décalé.
+- **Prochaine étape :** questions d'entraînement du chapitre 3, mini-exercices ch03_practice.py, puis n8n.
+
+
+## 30/12/2026
+- **Appris :** révision générale des chapitres 1 à 3 en écrivant du code : calculatrice d'âge (int(input())), table de multiplication (for, range(1, 11), trous %s), mot de passe avec while True, break, compteur d'erreurs et sys.exit().
+- **Lecture :** Automate the Boring Stuff, révision générale des chapitres 1 à 3 (exercices)
+- **Bloqué :** les espaces dans les trous %s ; convertir avec int() une seule fois, avant la boucle ; un compteur se met à 0 avant la boucle, pas dedans.
+- **Prochaine étape :** exercice 4 (Devine le nombre), puis bilan de ma préparation.
