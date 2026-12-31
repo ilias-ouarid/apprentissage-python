@@ -1,7 +1,8 @@
 import sys
-
 erreur=0
 while True:
+    
+    
     print('mot de passe:')
     mot_de_passe=input('>')
 
